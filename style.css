@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, sans-serif; /* Un tipo de letra común */
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fondo gris claro */
+    color: #333; /* Color de texto oscuro */
+}
+
+header {
+    background-color: #007bff; /* Color azul para la cabecera */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 5px;
+}
+
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: auto; /* Centrar el contenido principal */
+}
+
+.curso {
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 8px; /* Bordes redondeados */
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.1); /* Sombra ligera */
+}
+
+.curso img {
+    max-width: 100%; /* Asegura que la imagen no exceda el tamaño del contenedor */
+    height: auto;
+    display: block; /* Para centrar la imagen si quieres */
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
